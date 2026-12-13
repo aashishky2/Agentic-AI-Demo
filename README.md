@@ -2,6 +2,17 @@
 
 Fieldnote is a small recruitment workspace for jobs, candidates, hiring policies, and an approval-gated chat assistant.
 
+## Assessment materials
+
+- [Technical decisions](DECISIONS.md)
+
+## Submission checklist
+
+- The GitHub repository is public and includes its commit history.
+- Record a five-minute demo with your camera on, then include an accessible video link in your submission. Do not commit credentials or the `.env` file.
+- Complete the assessment at [hiring.defitex.in](http://hiring.defitex.in/).
+- Reply to the assessment email with your resume and repository link. Include the demo video link; use the subject **Agentic AI Intern**.
+
 ## Run with Docker
 
 ```sh
